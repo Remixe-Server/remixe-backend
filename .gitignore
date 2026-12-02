@@ -1,0 +1,10 @@
+target/
+.mvn/wrapper/maven-wrapper.jar
+output/
+uploads/
+node_modules/
+.env
+.env.*
+!.env.ec2.example
+*.log
+.DS_Store
